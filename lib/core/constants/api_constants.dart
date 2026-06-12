@@ -8,10 +8,7 @@ class ApiConstants {
   /// - Web: http://127.0.0.1:5000/api
   /// - Emulador Android: http://10.0.2.2:5000/api
   static String get baseUrl {
-    if (kIsWeb) {
-      return 'http://127.0.0.1:5000/api';
-    }
-    return 'http://10.0.2.2:5000/api';
+    return 'https://flask-restful-json-service-r2av.onrender.com/api';
   }
 
   /// Timeout de conexión en segundos.
