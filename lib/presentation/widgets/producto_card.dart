@@ -95,17 +95,21 @@ class ProductoCard extends StatelessWidget {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    'S/ ${producto.precio.toStringAsFixed(2)}',
-                    style: const TextStyle(
-                      color: AppTheme.primaryColor,
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
+                  Expanded(
+                    child: Text(
+                      'S/ ${producto.precio.toStringAsFixed(2)}',
+                      style: const TextStyle(
+                        color: AppTheme.primaryColor,
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                      ),
+                      overflow: TextOverflow.ellipsis,
                     ),
                   ),
+                  const SizedBox(width: 6),
                   Container(
                     padding:
-                        const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                        const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
                     decoration: BoxDecoration(
                       color: producto.stock > 0
                           ? AppTheme.secondaryColor.withValues(alpha: 0.15)
@@ -118,7 +122,7 @@ class ProductoCard extends StatelessWidget {
                         color: producto.stock > 0
                             ? AppTheme.secondaryColor
                             : AppTheme.errorColor,
-                        fontSize: 11,
+                        fontSize: 10,
                         fontWeight: FontWeight.w600,
                       ),
                     ),
